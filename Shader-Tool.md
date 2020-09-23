@@ -2,6 +2,16 @@
 
 Shaders are powerful tools for creating impressive visual effects. This page will go over how to use the Shader Tool to quickly experiment with shaders while making tModLoader mods. This is not a guide on how to program shaders, or how to use them within your mod's code, those are both explained in the [Expert Shader Guide](https://github.com/tModLoader/tModLoader/wiki/Expert-Shader-Guide) on the tModLoader wiki. Once you are familiar with shaders, you can use the Shader Tool to quickly test shaders.
 
+## Showcase
+Here are some short videos showing the capabilities of the tool. Read below to find out more.    
+
+Quickly iterating on shader code. Live building of edits:    
+![](https://thumbs.gfycat.com/ResponsibleEnormousIndochinahogdeer-size_restricted.gif) [HQ Version](https://gfycat.com/responsibleenormousindochinahogdeer)      
+
+Testing shader parameters.    
+![](https://thumbs.gfycat.com/AdoredDarkGoitered-size_restricted.gif) [HQ Version](https://gfycat.com/adoreddarkgoitered)      
+
+
 # Workflows
 
 Depending on what you are attempting to do with shaders, you'll want to follow one of the following workflows. The Shader Tool allows testing new shaders, as well as re-building existing shaders.
