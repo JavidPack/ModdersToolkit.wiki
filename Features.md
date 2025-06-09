@@ -4,9 +4,16 @@ WIP
 
 https://github.com/user-attachments/assets/674a0c7a-f042-47e9-8e18-631f3d284fc6
 
+![REPLDownedBoolExample_Small](https://github.com/user-attachments/assets/c44a410e-1114-4614-8bb9-366aaf5c2a22)
+
 https://github.com/user-attachments/assets/2d0b9517-714c-49ef-8043-6bb0feb0772b
 
+![REPLVelocityExample_Small](https://github.com/user-attachments/assets/cebe9642-71eb-430f-8f5b-72871c2ad771)
+
 https://github.com/user-attachments/assets/89735226-bea8-4f4e-b1b2-c6a92418b751
+
+![REPLExternalFileExample_Small](https://github.com/user-attachments/assets/8c45c07e-77d1-4625-95b2-51539e688f7e)
+
 
 # Projectile Tool
 
